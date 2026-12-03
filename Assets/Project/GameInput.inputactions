@@ -1,0 +1,35 @@
+{
+    "version": 1,
+    "name": "GameInput",
+    "maps": [
+        {
+            "name": "Move",
+            "id": "68eeec4d-144e-43db-832f-69323eedfab9",
+            "actions": [
+                {
+                    "name": "New action",
+                    "type": "Value",
+                    "id": "bb8ed248-dbc8-4e59-8690-8abd9dbc2104",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "0b0a3615-2b0f-4766-80cc-07a1fa66a314",
+                    "path": "<Gamepad>/leftStick",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "New action",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

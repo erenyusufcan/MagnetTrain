@@ -1,0 +1,13 @@
+/Library/
+/Temp/
+/Obj/
+/obj/
+/Logs/
+/UserSettings/
+/Build/
+/Builds/
+/.vs/
+*.csproj
+*.sln
+*.apk
+*.aab
