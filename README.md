@@ -47,29 +47,35 @@ The magnet uses a `PolygonCollider2D` and filtered physics overlap queries to de
 
 [DirectionalMagnet.cs](Assets/Project/Scripts/Element/DirectionalMagnet.cs) · [MagnetRadarView.cs](Assets/Project/Scripts/Element/MagnetRadarView.cs)
 
----
-
-## 🤖 Development Approach
-
-Magnet Train is my first completed AI-assisted game development project, built upon the Unity and C# foundations I established while developing my previous project, [Bitten](https://github.com/erenyusufcan/Bitten).
-
-The development process focused on combining AI-assisted implementation with software engineering principles, system design, technical decision-making, and maintainable architecture.
-
-Rather than using AI solely to generate code, the project served as an opportunity to explore how AI-generated solutions can be evaluated, understood, adapted, and integrated into a structured development workflow.
-
-The primary objective was to improve both development efficiency and technical competency while delivering a complete, playable game.
-
 ### 📦 Shared Collection and Delivery System
 
-Contact pickups and magnet pickups share a single `TryCollect()` method. Slots are reserved before pickup animations begin to prevent duplicate collection and overfilling. A separate delivery-ready state ensures that cargo reaches its slot before unloading. Delivery rewards are calculated once per group, while DOTween and quadratic Bézier curves animate the bolts into the station.
+Contact pickups and magnet pickups share a single `TryCollect()` method. Slots are reserved before pickup animations begin to prevent duplicate collection and overfilling. A separate delivery-ready state ensures that cargo reaches its slot before unloading.
+
+Delivery rewards are calculated once per group, while DOTween and quadratic Bézier curves animate the bolts into the station.
 
 [CollectableSlots.cs](Assets/Project/Scripts/Element/CollectableSlots.cs) · [DeliveryZone.cs](Assets/Project/Scripts/Element/DeliveryZone.cs)
 
 ### 🧩 Gameplay Architecture
 
-Gameplay elements, managers, and UI components are organized into separate script groups. `GameDirector` coordinates run resets, while dedicated systems handle Rigidbody2D movement, cargo-dependent speed, grid-based spawning, scoring, timing, and local best-score persistence using `PlayerPrefs`.
+Gameplay elements, managers, and UI components are organized into separate script groups, following the principle of Separation of Concerns.
+
+`GameDirector` coordinates run resets, while dedicated systems handle Rigidbody2D movement, cargo-dependent speed, grid-based spawning, scoring, timing, and local best-score persistence using `PlayerPrefs`.
 
 [GameDirector.cs](Assets/Project/Scripts/Manager/GameDirector.cs) · [TrainMovement.cs](Assets/Project/Scripts/Element/TrainMovement.cs) · [CollectableSpawner.cs](Assets/Project/Scripts/Element/CollectableSpawner.cs) · [PointManager.cs](Assets/Project/Scripts/Manager/PointManager.cs) · [TimerManager.cs](Assets/Project/Scripts/Manager/TimerManager.cs)
+
+---
+
+## 🤖 Development Approach
+
+Magnet Train is my first completed AI-assisted game development project, developed in approximately one week and built upon the Unity and C# foundations I established while working on my previous project, [Bitten](https://github.com/erenyusufcan/Bitten).
+
+The primary objective was not simply to develop another game, but to explore how artificial intelligence can be integrated into a structured software engineering workflow.
+
+Throughout development, I focused on balancing AI-assisted implementation with system design, technical decision-making, code comprehension, and maintainable architecture.
+
+This experience highlighted the importance of planning requirements and system architecture before implementation, evaluating alternative technical solutions, avoiding unnecessary complexity, and maintaining the ability to understand, debug, and modify AI-generated code.
+
+The project represents an important step toward a more conscious and integrated development workflow using ChatGPT, Codex, and GitHub, while continuing to expand my technical knowledge and engineering skills.
 
 ---
 
@@ -92,16 +98,27 @@ Gameplay elements, managers, and UI components are organized into separate scrip
 - DOTween
 - TextMesh Pro
 
+### Development Tools
+
+- ChatGPT
+- OpenAI Codex
+- Git & GitHub
+
 ---
 
 ## ▶️ Run Locally
 
 1. Clone or download this repository.
 2. Open the project in Unity Hub using **Unity 2022.3.62f3**.
-3. Open `Assets/Scenes/SampleScene.unity` and enter Play mode.
+3. Allow Unity to import assets and resolve package dependencies.
+4. Open `Assets/Scenes/SampleScene.unity` and enter Play mode.
 
 ---
 
 ## 👨‍💻 Developer
 
-Developed by [Eren Yusuf Can](https://github.com/erenyusufcan) as a completed Unity game development portfolio project.
+**[Eren Yusuf Can](https://github.com/erenyusufcan)**
+
+Software Engineering Student | Unity & C# Game Developer
+
+Developed as a completed game development portfolio project and an exploration of AI-assisted software engineering.
